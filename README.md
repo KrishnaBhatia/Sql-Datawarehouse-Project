@@ -1,1 +1,1 @@
-SQL-Data-Warehousing Project
+Welcome to the Data Warehousing and Analytical Project
